@@ -149,6 +149,7 @@
 - [Shopify MCP](https://github.com/Shopify/mcp-shopify) — E-commerce operations
 - [CoinMarketCap MCP](https://github.com/anjor/coinmarket-mcp-server) — Crypto market data
 - [Yahoo Finance MCP](https://github.com/rishikanthc/yahoo-finance-mcp) — Stock market data
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — Prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards via MIT MCP (zero withdrawal endpoints)
 
 ## Custom Server Builders
 
