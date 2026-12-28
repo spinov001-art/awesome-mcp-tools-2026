@@ -119,6 +119,7 @@
 - [Todoist MCP](https://github.com/abhiz123/todoist-mcp-server) — Task management
 - [Google Calendar MCP](https://github.com/nspady/google-calendar-mcp) — Calendar events
 - [Raycast MCP](https://github.com/raycast/mcp-server-raycast) — Raycast integration
+- [Sofia MCP](https://github.com/badjilounes/sofia-mcp) — Draft and schedule social posts for connected accounts
 
 ## AI & ML Servers
 
